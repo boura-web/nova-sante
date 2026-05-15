@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- =====================================================================
+       NOVA SANTÉ — Page d'accueil
+       Prestataire de santé à domicile
+       ===================================================================== -->
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO : titre et description -->
+  <title>NOVA SANTÉ — Prestataire de santé à domicile en France</title>
+  <meta name="description" content="NOVA SANTÉ accompagne au quotidien les patients à domicile : oxygénothérapie, apnées du sommeil, perfusion, nutrition, maintien à domicile. Une équipe disponible 24h/24.">
+  <meta name="keywords" content="santé à domicile, oxygénothérapie, apnée du sommeil, perfusion à domicile, PSAD, prestataire santé">
+  <meta name="author" content="NOVA SANTÉ">
+
+  <!-- Open Graph (partage sur les réseaux sociaux) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NOVA SANTÉ — La santé respire à domicile">
+  <meta property="og:description" content="Prestataire de santé à domicile : oxygénothérapie, PPC, perfusion, nutrition et maintien à domicile partout en France.">
+  <meta property="og:locale" content="fr_FR">
+
+  <!-- Favicon (à remplacer plus tard par une vraie icône) -->
+  <link rel="icon" type="image/png" href="images/logo.png">
+
+  <!-- Police Inter depuis Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Notre feuille de style -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===================================================================
+       HEADER : logo + menu de navigation
+       =================================================================== -->
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+
+        <!-- Logo cliquable qui ramène à l'accueil -->
+        <a href="index.html" class="header__logo" aria-label="Retour à l'accueil NOVA SANTÉ">
+          <img src="images/logo.png" alt="NOVA SANTÉ">
+        </a>
+
+        <!-- Menu principal -->
+        <nav class="nav" aria-label="Navigation principale">
+          <!-- Bouton burger (mobile uniquement) -->
+          <button class="nav__toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link is-active">Accueil</a></li>
+            <li><a href="a-propos.html" class="nav__link">À propos</a></li>
+            <li><a href="services.html" class="nav__link">Nos prestations</a></li>
+            <li><a href="contact.html" class="nav__link">Contact</a></li>
+          </ul>
+        </nav>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================
+       HERO : Accroche principale + image
+       =================================================================== -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero__inner">
+
+        <div class="hero__content">
+          <span class="hero__tagline">Prestataire de santé à domicile</span>
+
+          <h1 class="hero__title">
+            Votre santé <span>respire</span> à domicile.
+          </h1>
+
+          <p class="hero__desc">
+            Chez NOVA SANTÉ, nous accompagnons chaque jour des milliers de patients
+            avec écoute, expertise et bienveillance. Une équipe disponible 24h/24
+            pour rendre les traitements plus simples et plus sereins à la maison.
+          </p>
+
+          <div class="hero__cta">
+            <a href="services.html" class="btn btn--primary">Découvrir nos prestations</a>
+            <a href="contact.html" class="btn btn--outline">Nous contacter</a>
+          </div>
+        </div>
+
+        <!-- Image (Unsplash, libre de droits, à remplacer par votre photo plus tard) -->
+        <div class="hero__image">
+          <img
+            src="https://images.unsplash.com/photo-1631815589968-fdb09a223b1e?auto=format&fit=crop&w=900&q=80"
+            alt="Soignante NOVA SANTÉ accompagnant un patient à domicile"
+            loading="eager">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       STATS : Chiffres clés
+       =================================================================== -->
+  <section class="stats">
+    <div class="container">
+      <div class="stats__grid">
+
+        <div class="stat">
+          <div class="stat__number" data-target="15000" data-prefix="+">+15 000</div>
+          <div class="stat__label">Patients accompagnés chaque année</div>
+        </div>
+
+        <div class="stat">
+          <div class="stat__number" data-target="12">12</div>
+          <div class="stat__label">Années d'expérience</div>
+        </div>
+
+        <div class="stat">
+          <div class="stat__number" data-target="8">8</div>
+          <div class="stat__label">Agences en France</div>
+        </div>
+
+        <div class="stat">
+          <div class="stat__number">24/7</div>
+          <div class="stat__label">Disponibilité permanente</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       SERVICES : Aperçu des prestations
+       =================================================================== -->
+  <section class="section">
+    <div class="container">
+
+      <div class="section__header">
+        <h2>Nos prestations à domicile</h2>
+        <p>Une gamme complète de solutions médico-techniques pour faciliter le quotidien des patients et soutenir les professionnels de santé.</p>
+      </div>
+
+      <div class="services-grid">
+
+        <!-- Service 1 — Oxygénothérapie (icône : poumons) -->
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6.081 20c1.85-1 2.919-3.249 2.919-5.5V11a3 3 0 0 0-6 0v3c0 1.5.5 4 3.081 6Z"/><path d="M17.919 20c-1.85-1-2.919-3.249-2.919-5.5V11a3 3 0 0 1 6 0v3c0 1.5-.5 4-3.081 6Z"/><path d="M12 18V4"/><path d="M9 7h6"/></svg>
+          </div>
+          <h3>Oxygénothérapie</h3>
+          <p>Traitement de l'insuffisance respiratoire à domicile, avec un suivi technique et humain à chaque étape.</p>
+        </article>
+
+        <!-- Service 2 — Apnées du sommeil (icône : lune) -->
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          </div>
+          <h3>Apnées du sommeil</h3>
+          <p>Mise en place et suivi du traitement par PPC pour retrouver un sommeil réparateur et préserver votre santé.</p>
+        </article>
+
+        <!-- Service 3 — Ventilation non invasive (icône : vent / flux d'air) -->
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M17.7 7.7a2.5 2.5 0 1 1 1.8 4.3H2"/><path d="M9.6 4.6A2 2 0 1 1 11 8H2"/><path d="M12.6 19.4A2 2 0 1 0 14 16H2"/></svg>
+          </div>
+          <h3>Ventilation non invasive</h3>
+          <p>Une assistance respiratoire adaptée à votre pathologie, installée et accompagnée par nos techniciens experts.</p>
+        </article>
+
+        <!-- Service 4 — Perfusion à domicile (icône : goutte) -->
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></svg>
+          </div>
+          <h3>Perfusion à domicile</h3>
+          <p>Une prise en charge sécurisée pour vos traitements par perfusion, dans le confort de votre foyer.</p>
+        </article>
+
+        <!-- Service 5 — Nutrition entérale (icône : bouteille / nutrition) -->
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 21h18"/><path d="M20 21V11a5 5 0 0 0-5-5h-3a5 5 0 0 0-5 5v10"/><path d="M12 6V3"/><path d="M9 3h6"/></svg>
+          </div>
+          <h3>Nutrition entérale</h3>
+          <p>Accompagnement complet pour la nutrition à domicile, avec un suivi diététique personnalisé.</p>
+        </article>
+
+        <!-- Service 6 — Maintien à domicile (icône : maison) -->
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l9-5 9 5v13"/><path d="M3 14h18"/><path d="M9 21v-7h6v7"/></svg>
+          </div>
+          <h3>Maintien à domicile</h3>
+          <p>Lits médicalisés, aides techniques et matériels adaptés pour préserver votre autonomie chez vous.</p>
+        </article>
+
+      </div>
+
+      <div style="text-align:center; margin-top: 2.5rem;">
+        <a href="services.html" class="btn btn--outline">Voir toutes nos prestations</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       ABOUT PREVIEW : Image + texte (casse la monotonie visuelle)
+       =================================================================== -->
+  <section class="section">
+    <div class="container">
+      <div class="about-preview">
+
+        <div class="about-preview__image">
+          <img
+            src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=900&q=80"
+            alt="Équipe NOVA SANTÉ lors d'une intervention à domicile"
+            loading="lazy">
+        </div>
+
+        <div class="about-preview__content">
+          <span class="hero__tagline">Notre engagement</span>
+          <h2>Une équipe à vos côtés, à chaque étape du parcours de soin.</h2>
+          <p>
+            Depuis plus de douze ans, NOVA SANTÉ accompagne les patients et les
+            soignants avec une exigence : rendre les traitements à domicile aussi
+            simples et sereins que possible. Nos techniciens, infirmiers et
+            conseillers travaillent main dans la main avec les professionnels
+            de santé pour offrir une prise en charge sur-mesure.
+          </p>
+          <p>
+            La proximité, l'écoute et la réactivité sont les piliers de notre
+            métier. Chaque patient est unique, chaque accompagnement l'est aussi.
+          </p>
+          <a href="a-propos.html" class="btn btn--outline" style="margin-top: 1rem;">En savoir plus sur nous</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       PILIERS : Pourquoi nous choisir
+       =================================================================== -->
+  <section class="section section--soft">
+    <div class="container">
+
+      <div class="section__header">
+        <h2>Pourquoi nous faire confiance ?</h2>
+        <p>Quatre engagements forts qui guident chacune de nos interventions auprès des patients et des professionnels de santé.</p>
+      </div>
+
+      <div class="pillars">
+
+        <!-- Pilier 1 — Expertise médicale (icône : calendrier médical) -->
+        <div class="pillar">
+          <div class="pillar__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/><path d="M10 16h4"/><path d="M12 14v4"/></svg>
+          </div>
+          <h3>Expertise médicale</h3>
+          <p>Une équipe de professionnels formés aux dernières recommandations médicales et techniques.</p>
+        </div>
+
+        <!-- Pilier 2 — Proximité (icône : épingle de carte) -->
+        <div class="pillar">
+          <div class="pillar__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Proximité</h3>
+          <p>Un maillage d'agences sur tout le territoire pour une intervention rapide près de chez vous.</p>
+        </div>
+
+        <!-- Pilier 3 — Disponibilité 24/7 (icône : horloge) -->
+        <div class="pillar">
+          <div class="pillar__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <h3>Disponibilité 24/7</h3>
+          <p>Une assistance technique permanente, jour et nuit, week-ends et jours fériés inclus.</p>
+        </div>
+
+        <!-- Pilier 4 — Approche humaine (icône : cœur) -->
+        <div class="pillar">
+          <div class="pillar__icon">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+          </div>
+          <h3>Approche humaine</h3>
+          <p>L'écoute du patient et de son entourage est au cœur de chacune de nos interventions.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       CTA BANNER : Appel à l'action final
+       =================================================================== -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Une question, un besoin ?</h2>
+      <p>Notre équipe est à votre écoute pour étudier votre situation et vous proposer un accompagnement personnalisé.</p>
+      <a href="contact.html" class="btn btn--primary">Contactez-nous</a>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       FOOTER : Pied de page
+       =================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+
+        <!-- Colonne 1 : Logo + courte présentation -->
+        <div class="footer__col">
+          <div class="footer__logo">
+            <img src="images/logo.png" alt="NOVA SANTÉ">
+          </div>
+          <p style="color: rgba(255,255,255,0.7); font-size: 0.95rem;">
+            Prestataire de santé à domicile.<br>
+            La santé respire à domicile.
+          </p>
+        </div>
+
+        <!-- Colonne 2 : Navigation -->
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="services.html">Nos prestations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Colonne 3 : Contact rapide -->
+        <div class="footer__col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+33100000000">01 00 00 00 00</a></li>
+            <li><a href="mailto:contact@nova-sante.fr">contact@nova-sante.fr</a></li>
+            <li>Disponible 24h/24, 7j/7</li>
+          </ul>
+        </div>
+
+        <!-- Colonne 4 : Mentions légales -->
+        <div class="footer__col">
+          <h4>Informations</h4>
+          <ul>
+            <li><a href="mentions-legales.html">Mentions légales</a></li>
+            <li><a href="politique-confidentialite.html">Politique de confidentialité</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        © <span id="current-year"></span> NOVA SANTÉ — Tous droits réservés.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script principal -->
+  <script src="js/script.js"></script>
+</body>
+</html>
